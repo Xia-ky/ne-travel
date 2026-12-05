@@ -8,12 +8,12 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="format-detection" content="telephone=no">
-<meta name="description" content="东北边境十四日手册：南京—沈阳—丹东—延吉—防川—长白山—雪乡—佳木斯—抚远—哈尔滨，鸭绿江、图们江、乌苏里江，一条贴着国境线走的冬季路线。">
-<meta property="og:title" content="东北边境 · 十四日手册">
-<meta property="og:description" content="从鸭绿江到乌苏里江，十四天，三段火车，一条贴着国境线走的路。">
+<meta name="description" content="东北边境行程攻略：南京—沈阳—丹东—延吉—防川—长白山—雪乡—镜泊湖—佳木斯—抚远—同江—哈尔滨，鸭绿江、图们江、乌苏里江，一条贴着国境线走的冬季路线。">
+<meta property="og:title" content="东北边境 · 行程攻略">
+<meta property="og:description" content="从鸭绿江到乌苏里江，十六天，两段火车，一条贴着国境线走的路。">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230d1a20'/%3E%3Cpath d='M16 6v20M8 11l16 10M24 11L8 21' stroke='%23e8e1d2' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
-<title>东北边境 · 十四日手册</title>
+<title>东北边境 · 行程攻略</title>
 <style>
 *,*::before,*::after{box-sizing:border-box}
 :root{
@@ -330,7 +330,7 @@ footer .big{font-family:var(--serif);font-size:15px;color:var(--ink-2);letter-sp
 <body>
 
 <div class="bar">
-  <div class="brand">东北边境<small>14 天 · 3 段火车 · 4 人</small></div>
+  <div class="brand">东北边境<small>16 天主线 · 2 段火车 · 4 人</small></div>
   <div class="spacer"></div>
   <button class="iconbtn" id="themeBtn" aria-label="切换配色" title="切换配色（自动 → 白天 → 黑夜）">◐</button>
 </div>
@@ -338,6 +338,7 @@ footer .big{font-family:var(--serif);font-size:15px;color:var(--ink-2);letter-sp
 <nav class="navchips" aria-label="页面导航">
   <a href="#now">此刻</a>
   <a href="#map">总览</a>
+  <a href="#plan">怎么拼</a>
   <a href="#days">逐日</a>
   <a href="#todo">待办</a>
   <a href="#tips">贴士</a>
@@ -352,7 +353,7 @@ footer .big{font-family:var(--serif);font-size:15px;color:var(--ink-2);letter-sp
     <div class="hero-inner">
       <div class="hero-top">
         <span class="pill live">此刻关注</span>
-        <span class="pill" id="dayPill">14 天 · 13 晚</span>
+        <span class="pill" id="dayPill">16 天 · 15 晚</span>
       </div>
       <p class="kicker" id="evPlace">NEXT · D1 17:00 南京站</p>
       <h1 id="evLabel">从鸭绿江到乌苏里江</h1>
@@ -374,7 +375,7 @@ footer .big{font-family:var(--serif);font-size:15px;color:var(--ink-2);letter-sp
 </div>
 
 <section id="map">
-  <div class="sec-head"><span class="no">01</span><h2>十四天的形状</h2></div>
+  <div class="sec-head"><span class="no">01</span><h2>这条路线的形状</h2></div>
   <p class="sec-sub">一条贴着国境线走的折线：鸭绿江、图们江、乌苏里江，从丹东一路顶到抚远，最后经哈尔滨回家。底图是真实地理边界，路线叠在上面。</p>
   <div class="mapcard">
 <svg id="mapSvg" viewBox="0 0 600 760" role="img" aria-label="东北东部环线地图：南京—沈阳—丹东—延吉—防川—长白山—雪乡—佳木斯—抚远—哈尔滨">
@@ -395,15 +396,18 @@ footer .big{font-family:var(--serif);font-size:15px;color:var(--ink-2);letter-sp
 <g class="route" data-day="6"><path class="halo" d="M392.6 275.6L402.7 273.2L418.0 277.2L424.8 296.0"/><path class="line" d="M392.6 275.6L402.7 273.2L418.0 277.2L424.8 296.0" style="stroke:var(--c3)"/></g>
 <g class="route" data-day="7"><path class="halo" d="M392.6 275.6L354.9 257.2L351.0 296.0L349.9 312.0"/><path class="line" d="M392.6 275.6L354.9 257.2L351.0 296.0L349.9 312.0" style="stroke:var(--c3)"/></g>
 <g class="route" data-day="9"><path class="halo" d="M349.9 312.0L354.9 257.2L374.7 236.0L374.7 216.0"/><path class="line" d="M349.9 312.0L354.9 257.2L374.7 236.0L374.7 216.0" style="stroke:var(--c4)"/></g>
-<g class="route" data-day="10"><path class="halo" d="M374.7 216.0L395.3 210.0L416.5 120.0L465.8 102.0L481.1 86.0L533.7 57.6"/><path class="line" d="M374.7 216.0L395.3 210.0L416.5 120.0L465.8 102.0L481.1 86.0L533.7 57.6" style="stroke:var(--c4)"/></g>
-<g class="route" data-day="12"><path class="halo" d="M528.7 52.6L476.1 81.0L411.5 115.0L396.2 135.0L302.7 157.0"/><path class="line" d="M528.7 52.6L476.1 81.0L411.5 115.0L396.2 135.0L302.7 157.0" style="stroke:var(--c5)"/></g>
-<g class="route" data-day="14"><path class="halo" d="M307.7 162.0Q218.3 440.0 76.7 709.6"/><path class="line" d="M307.7 162.0Q218.3 440.0 76.7 709.6" stroke-dasharray="8 6" style="stroke:var(--c6)"/></g>
+<g class="route" data-day="10"><path class="halo" d="M374.7 216.0L374.7 236.0"/><path class="line" d="M374.7 216.0L374.7 236.0" style="stroke:var(--c4)"/></g>
+<g class="route" data-day="11"><path class="halo" d="M374.7 236.0L395.3 210.0L416.5 120.0"/><path class="line" d="M374.7 236.0L395.3 210.0L416.5 120.0" style="stroke:var(--c4)"/></g>
+<g class="route" data-day="12"><path class="halo" d="M416.5 120.0L481.1 86.0L533.7 57.6"/><path class="line" d="M416.5 120.0L481.1 86.0L533.7 57.6" style="stroke:var(--c5)"/></g>
+<g class="route" data-day="13"><path class="halo" d="M537.7 61.6L485.1 90.0"/><path class="line" d="M537.7 61.6L485.1 90.0" style="stroke:var(--c5)"/></g>
+<g class="route" data-day="14"><path class="halo" d="M485.1 90.0L420.5 124.0L400.2 139.0L311.7 166.0"/><path class="line" d="M485.1 90.0L420.5 124.0L400.2 139.0L311.7 166.0" style="stroke:var(--c5)"/></g>
+
+<g class="route" data-day="16"><path class="halo" d="M307.7 162.0Q218.3 440.0 76.7 709.6"/><path class="line" d="M307.7 162.0Q218.3 440.0 76.7 709.6" stroke-dasharray="8 6" style="stroke:var(--c6)"/></g>
 <g class="transit">
 <circle cx="395.3" cy="210.0" r="2.4"/><text x="402.3" y="201.0" text-anchor="end">牡丹江</text>
-<circle cx="481.1" cy="86.0" r="2.4"/><text x="487.1" y="79.0" text-anchor="end">同江</text>
 <circle cx="269.0" cy="236.0" r="2.4"/><text x="263.0" y="243.0" text-anchor="end">长春</text>
 </g>
-<g class="node" data-days="1,14" data-goto="d1">
+<g class="node" data-days="1,16" data-goto="d1">
 <circle cx="76.7" cy="709.6" r="6.5"/>
 <text x="76.7" y="733.6" text-anchor="middle">南京</text>
 </g>
@@ -431,15 +435,23 @@ footer .big{font-family:var(--serif);font-size:15px;color:var(--ink-2);letter-sp
 <circle cx="374.7" cy="216.0" r="6.5"/>
 <text x="364.7" y="208.0" text-anchor="end">雪乡</text>
 </g>
-<g class="node" data-days="10" data-goto="d10">
+<g class="node" data-days="10,11" data-goto="d10">
+<circle cx="374.7" cy="236.0" r="5.5"/>
+<text x="384.7" y="243.0" text-anchor="start">镜泊湖</text>
+</g>
+<g class="node" data-days="11,12" data-goto="d11">
 <circle cx="416.5" cy="120.0" r="6.5"/>
 <text x="426.5" y="118.0" text-anchor="start">佳木斯</text>
 </g>
-<g class="node" data-days="11,12" data-goto="d11">
+<g class="node" data-days="12,13,14" data-goto="d13">
+<circle cx="481.1" cy="86.0" r="6.5"/>
+<text x="491.1" y="83.0" text-anchor="start">同江</text>
+</g>
+<g class="node" data-days="12,13" data-goto="d12">
 <circle cx="533.7" cy="57.6" r="6.5"/>
 <text x="522.7" y="53.6" text-anchor="end">抚远</text>
 </g>
-<g class="node" data-days="13,14" data-goto="d13">
+<g class="node" data-days="14,15,16" data-goto="d14">
 <circle cx="307.7" cy="162.0" r="6.5"/>
 <text x="318.7" y="165.0" text-anchor="start">哈尔滨</text>
 </g>
@@ -450,32 +462,83 @@ footer .big{font-family:var(--serif);font-size:15px;color:var(--ink-2);letter-sp
       <span><i style="border-color:var(--c1)"></i>D1–D3 南京→沈阳→丹东</span>
       <span><i style="border-color:var(--c2)"></i>D4 丹东→延吉</span>
       <span><i style="border-color:var(--c3)"></i>D6–D7 延边→长白山</span>
-      <span><i style="border-color:var(--c4)"></i>D9–D10 长白山→雪乡→佳木斯</span>
-      <span><i style="border-color:var(--c5)"></i>D10–D12 佳木斯→抚远→哈尔滨</span>
-      <span><i style="border-color:var(--c6)"></i>D14 哈尔滨→南京</span>
+      <span><i style="border-color:var(--c4)"></i>D9–D11 长白山→雪乡→镜泊湖→佳木斯</span>
+      <span><i style="border-color:var(--c5)"></i>D12–D14 佳木斯→抚远→同江→哈尔滨</span>
+      <span><i style="border-color:var(--c6)"></i>D16 哈尔滨→南京</span>
     </div>
     <p class="mapnote">底图为真实海岸线、国界与省界（Natural Earth / DataV），矢量内嵌、离线可看；路线按实际铁路与公路走向叠加。点城名跳到当天。</p>
   </div>
   <div class="stats">
-    <div class="stat"><b>14</b><span>天 / 13 晚</span></div>
-    <div class="stat"><b>3</b><span>晚睡在火车上</span></div>
-    <div class="stat"><b>≈4,600</b><span>公里铁路</span></div>
-    <div class="stat"><b>≈1,600</b><span>公里公路</span></div>
+    <div class="stat"><b>16</b><span>天 / 15 晚</span></div>
+    <div class="stat"><b>2</b><span>晚睡在火车上</span></div>
+    <div class="stat"><b>≈5,000</b><span>公里铁路</span></div>
+    <div class="stat"><b>≈1,800</b><span>公里公路</span></div>
   </div>
 
   <div class="risk">
     <h3>先说四句实话</h3>
     <ol>
-      <li><span class="rt"><b>这条线砍掉了漠河、亚布力、雾凇岛和大连。</b>理由不是它们不好，是和你要的地方"撞了"：雪看雪乡、雾凇看丹东江雾、极地看抚远东极。同类只留一个，才塞得进 14 天。</span></li>
-      <li><span class="rt"><b>丹东—延吉要回沈阳中转，约 5.5 小时；抚远回哈尔滨是一整夜火车（K7066，约 14 小时）。</b>这两段是全程最耗人的路，别安排在到达当天做重体力活动。</span></li>
+      <li><span class="rt"><b>这条线砍掉了漠河、亚布力、雾凇岛和大连。</b>理由不是它们不好，是和你要的地方"撞了"：雪看雪乡、雾凇看丹东江雾、极地看抚远东极。同类只留一个，才塞得进一趟行程。</span></li>
+      <li><span class="rt"><b>丹东—延吉要回沈阳中转，约 5.5 小时；同江回哈尔滨要一整天（大巴 + 高铁，约 5 小时）。</b>这两段是全程最耗人的路，别安排在到达当天做重体力活动。</span></li>
       <li><span class="rt"><b>三个边境点都可能临时管制。</b>丹东江边、防川、黑瞎子岛都靠近国界，身份证随身带，无人机别带，拍照别对着哨所。</span></li>
-      <li><span class="rt"><b>这条线以高铁 + 包车为主。</b>真正的绿皮只有 Z176（南京—沈阳）和 K7065/K7066（佳木斯⇄抚远）三段。想全程绿皮，这条线走不通。</span></li>
+      <li><span class="rt"><b>这条线以高铁 + 包车为主。</b>真正的绿皮只有两段：Z176（南京—沈阳）和 K7065（佳木斯—抚远）。想全程绿皮，这条线走不通。</span></li>
     </ol>
   </div>
 </section>
 
+<section id="plan">
+  <div class="sec-head"><span class="no">02</span><h2>怎么拼</h2></div>
+  <p class="sec-sub">这条线不是一个固定天数的团，是 6 个模块。整段拿走，或者只留两段，天数你定。</p>
+  <div class="plans">
+    <div class="plan on">
+      <header><b>A · 边境线</b><em>6 天</em></header>
+      <p>南京 → 沈阳 → 丹东 → 延吉 → 图们 / 珲春 / 防川</p>
+      <p>鸭绿江断桥、虎山长城、朝鲜族、一眼望三国。</p>
+    </div>
+    <div class="plan">
+      <header><b>B · 长白线</b><em>2 天</em></header>
+      <p>延吉 → 长白山</p>
+      <p>魔界雾凇、天池、聚龙温泉。天池看风，魔界看早。</p>
+    </div>
+    <div class="plan">
+      <header><b>C · 雪线</b><em>1 天</em></header>
+      <p>长白山 → 雪乡</p>
+      <p>480 公里包车，雪蘑菇、羊草山日落。</p>
+    </div>
+    <div class="plan">
+      <header><b>D · 湖区</b><em>1 天</em></header>
+      <p>雪乡 → 镜泊湖 → 牡丹江</p>
+      <p>吊水楼冰瀑、冬捕、湖鱼。冬天湖面封冻，能走人。</p>
+    </div>
+    <div class="plan">
+      <header><b>E · 东极线</b><em>3 天</em></header>
+      <p>佳木斯 → 抚远 → 同江</p>
+      <p>K7065 夜车、东极广场、黑瞎子岛、赫哲族、三江口。</p>
+    </div>
+    <div class="plan">
+      <header><b>F · 归程</b><em>3 天</em></header>
+      <p>同江 → 佳木斯 → 哈尔滨 → 南京</p>
+      <p>中央大街、冰雪大世界，最后从太平机场走。</p>
+    </div>
+  </div>
+
+  <p class="sec-sub" style="margin-top:22px">可加可换的途径点（按兴趣挑，不必全去）</p>
+  <div class="plans">
+    <div class="plan"><header><b>漠河 · 北极村</b><em>+3 天</em></header><p>哈尔滨 ⇄ 漠河夜车，最北、极光、龙江第一湾。极光要 Kp≥5，看天。</p></div>
+    <div class="plan"><header><b>集安</b><em>+1 天</em></header><p>丹东往上游走，高句丽王城、鸭绿江边境公路。可以替掉“回沈阳”那段回头路。</p></div>
+    <div class="plan"><header><b>横道河子</b><em>+1 天</em></header><p>哈尔滨—牡丹江之间的中东铁路小镇，俄式木屋、机车库，雪后像油画。</p></div>
+    <div class="plan"><header><b>绥芬河</b><em>+1 天</em></header><p>中俄口岸，铁路穿城。从牡丹江往返，半天口岸、半天老建筑。</p></div>
+    <div class="plan"><header><b>亚布力</b><em>+1 天</em></header><p>滑雪。和雪乡二选一，或者加一天两个都去。</p></div>
+    <div class="plan"><header><b>阿尔山</b><em>+2 天</em></header><p>不冻河、火山、雪村。从海拉尔进，和东极线是反方向，二选一。</p></div>
+    <div class="plan"><header><b>大连</b><em>+2 天</em></header><p>海冰、滨海路、有轨电车。从沈阳南下，适合回程前加。</p></div>
+    <div class="plan"><header><b>查干湖</b><em>+1 天</em></header><p>冬捕，12 月底到 1 月。在吉林松原，和主线不顺路，要专门绕。</p></div>
+  </div>
+
+  <p class="sec-sub" style="margin-top:20px">天数组合：最短 12 天（A+B+C+F）· 标准 16 天（全部）· 19 天（+漠河）· 21 天（+漠河+阿尔山）。</p>
+</section>
+
 <section id="days">
-  <div class="sec-head"><span class="no">02</span><h2>逐日行程</h2></div>
+  <div class="sec-head"><span class="no">03</span><h2>逐日行程</h2></div>
   <p class="sec-sub">左边是北京时间（UTC+8），点地点名或"G / 高德"直接唤起导航；每天顶部展开可以看当日路线，一键多点导航。日期未定，只写第几天和钟点。</p>
 
   <details class="day" id="d1" open style="--dc:var(--c1)">
@@ -1086,69 +1149,201 @@ footer .big{font-family:var(--serif);font-size:15px;color:var(--ink-2);letter-sp
   <details class="day" id="d12" style="--dc:var(--c5)">
     <summary>
       <span class="dnum">D12</span>
-      <span class="dmain"><b>抚远 → 哈尔滨</b><span>K7066 · 14 小时 · 一夜回到松花江</span></span>
-      <span class="dmeta"><em>火车过夜</em>硬卧</span>
+      <span class="dmain"><b>抚远 · 东极</b><span>黑瞎子岛 · 东方第一哨</span></span>
+      <span class="dmeta"><em>-28℃</em>宿 抚远</span>
     </summary>
     <div class="daybody">
       <div class="route">
         <div class="mini" data-day="12"></div>
-        <div class="routebar"><span>抚远</span><span>同江</span><span>佳木斯</span><span>哈尔滨东</span></div>
+        <div class="routebar"><span>抚远站</span><span>东极广场</span><span>黑瞎子岛</span><span>乌苏镇</span></div>
         <div class="routelinks">
-          <a href="https://www.google.com/maps/dir/?api=1&amp;origin=48.3600,134.2900&amp;destination=45.7500,126.6300&amp;waypoints=47.6500,132.5100%7C46.8000,130.3200&amp;travelmode=transit" target="_blank" rel="noopener">Google 全天多点导航</a>
-          <a class="alt" href="https://uri.amap.com/navigation?from=134.2900,48.3600,%E6%8A%9A%E8%BF%9C&amp;to=126.6300,45.7500,%E5%93%88%E5%B0%94%E6%BB%A8&amp;via=132.5100,47.6500,%E5%90%8C%E6%B1%9F%7C130.3200,46.8000,%E4%BD%B3%E6%9C%A8%E6%96%AF&amp;mode=car&amp;callnative=1" target="_blank" rel="noopener">高德</a>
+          <a href="https://www.google.com/maps/dir/?api=1&amp;origin=48.3600,134.2900&amp;destination=48.3000,134.7000&amp;waypoints=48.3400,134.4000%7C48.3500,134.6000&amp;travelmode=driving" target="_blank" rel="noopener">Google 全天多点导航</a>
+          <a class="alt" href="https://uri.amap.com/navigation?from=134.2900,48.3600,%E6%8A%9A%E8%BF%9C&amp;to=134.7000,48.3000,%E9%BB%91%E7%9E%8E%E5%AD%90%E5%B2%9B&amp;via=134.4000,48.3400,%E4%B8%9C%E6%9E%81%E5%B9%BF%E5%9C%BA%7C134.6000,48.3500,%E4%B9%8C%E8%8B%8F%E9%95%87&amp;mode=car&amp;callnative=1" target="_blank" rel="noopener">高德</a>
         </div>
       </div>
       <ol class="tl">
         <li>
-          <div class="t"><b>08:00</b><span>UTC+8</span></div>
-          <div class="c"><h4>鱼市 · 早市</h4><p>抚远的鱼市早上最热闹，买点鱼干带上火车。</p>
-            <div class="meta"><em class="tag">补给</em></div>
+          <div class="t"><b>06:35</b><span>UTC+8</span></div>
+          <div class="c"><h4>到抚远</h4><p>中国最东的县城，天亮得早。出站先找地方暖和。</p>
+            <div class="meta"><em class="tag cold">-28℃</em></div>
           </div>
         </li>
         <li>
-          <div class="t"><b>10:00</b><span>UTC+8</span></div>
-          <div class="c"><h4>黑龙江边再走一次</h4><p>白天看江面，比日出时更清楚。对岸的俄罗斯村庄很小。</p>
+          <div class="t"><b>07:00</b><span>UTC+8</span></div>
+          <div class="c"><h4>东极广场看日出</h4><p>冬天日出 06:50 左右，站前打车 10 分钟。这里是“东方第一缕阳光”的打卡点。</p>
             <div class="meta"><em class="tag free">免费</em></div>
           </div>
         </li>
         <li>
-          <div class="t"><b>12:00</b><span>UTC+8</span></div>
-          <div class="c"><h4>午饭，回酒店取行李</h4><p>下午的车，时间宽裕。</p></div>
+          <div class="t"><b>08:30</b><span>UTC+8</span></div>
+          <div class="c"><h4>早饭：鱼市</h4><p>抚远的江鱼市场，早上最热闹。鲟鳇鱼、大马哈鱼、江虾，按斤称。</p></div>
         </li>
         <li>
-          <div class="t"><b>16:35</b><span>UTC+8</span></div>
-          <div class="c"><h4>K7066 · 抚远 → 哈尔滨东</h4><p>14 小时上下，次日 07:00 前到。硬卧约 200 元。过佳木斯时是半夜，别下车。</p>
-            <div class="meta"><em class="tag book">硬卧 ×4</em><em class="tag">火车过夜</em></div>
+          <div class="t"><b>10:00</b><span>UTC+8</span></div>
+          <div class="c"><h4><a class="place" href="https://www.google.com/maps/dir/?api=1&amp;destination=48.3000,134.7000" target="_blank" rel="noopener">黑瞎子岛</a></h4><p>2008 年一半回归中国。湿地公园、东极宝塔、探秘野熊园，联票 110 元；冬天可自驾登岛。</p>
+            <div class="meta"><em class="tag book">联票 110</em><em class="tag cold">-28℃</em><span class="navs"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=48.3000,134.7000" target="_blank" rel="noopener">G</a><a href="https://uri.amap.com/navigation?to=134.7000,48.3000,%E9%BB%91%E7%9E%8E%E5%AD%90%E5%B2%9B&amp;mode=car&amp;callnative=1" target="_blank" rel="noopener">高德</a></span></div>
+          </div>
+        </li>
+        <li>
+          <div class="t"><b>14:00</b><span>UTC+8</span></div>
+          <div class="c"><h4>午饭：江鱼</h4><p>抚远的江鱼是这趟最值的一顿，清炖或红烧，别放太多调料。</p>
+            <div class="meta"><em class="tag">午饭</em></div>
+          </div>
+        </li>
+        <li>
+          <div class="t"><b>15:30</b><span>UTC+8</span></div>
+          <div class="c"><h4>乌苏镇 · 东方第一哨</h4><p>中国最东的镇，哨所不能靠近，在远处看一眼。江对岸是俄罗斯的哈巴罗夫斯克方向。</p>
+            <div class="meta"><em class="tag warn">边境管制</em></div>
+          </div>
+        </li>
+        <li>
+          <div class="t"><b>17:00</b><span>UTC+8</span></div>
+          <div class="c"><h4>黑龙江边日落</h4><p>抚远在黑龙江和乌苏里江交汇处，冬天的江面是一整块白。</p>
+            <div class="meta"><em class="tag free">免费</em></div>
+          </div>
+        </li>
+        <li>
+          <div class="t"><b>18:30</b><span>UTC+8</span></div>
+          <div class="c"><h4>晚饭，住抚远</h4><p>县城不大，选离江边近的。</p>
+            <div class="meta"><em class="tag book">住宿 ×1</em></div>
           </div>
         </li>
       </ol>
-      <div class="stay"><b>今晚住</b>K7066 硬卧。这趟车沿着松花江走，醒来就是哈尔滨。</div>
+      <div class="stay"><b>今晚住</b>抚远县城，选离江边近的。</div>
     </div>
   </details>
 
-  <details class="day" id="d13" style="--dc:var(--c6)">
+  <details class="day" id="d13" style="--dc:var(--c5)">
     <summary>
       <span class="dnum">D13</span>
-      <span class="dmain"><b>哈尔滨 · 中转与补给</b><span>中央大街 · 冰雪大世界</span></span>
-      <span class="dmeta"><em>-20℃</em>宿 哈尔滨</span>
+      <span class="dmain"><b>抚远 → 同江</b><span>三江口 · 街津口赫哲族</span></span>
+      <span class="dmeta"><em>-26℃</em>宿 同江</span>
     </summary>
     <div class="daybody">
       <div class="route">
         <div class="mini" data-day="13"></div>
-        <div class="routebar"><span>哈尔滨东</span><span>中央大街</span><span>老道外</span><span>冰雪大世界</span></div>
+        <div class="routebar"><span>抚远</span><span>街津口</span><span>三江口</span><span>同江</span></div>
         <div class="routelinks">
-          <a href="https://www.google.com/maps/dir/?api=1&amp;origin=45.7750,126.7050&amp;destination=45.8030,126.5850&amp;waypoints=45.7730,126.6170%7C45.7620,126.6500&amp;travelmode=transit" target="_blank" rel="noopener">Google 全天多点导航</a>
-          <a class="alt" href="https://uri.amap.com/navigation?from=126.7050,45.7750,%E5%93%88%E5%B0%94%E6%BB%A8%E4%B8%9C%E7%AB%99&amp;to=126.5850,45.8030,%E5%86%B0%E9%9B%AA%E5%A4%A7%E4%B8%96%E7%95%8C&amp;via=126.6170,45.7730,%E4%B8%AD%E5%A4%AE%E5%A4%A7%E8%A1%97%7C126.6500,45.7620,%E8%80%81%E9%81%93%E5%A4%96&amp;mode=car&amp;callnative=1" target="_blank" rel="noopener">高德</a>
+          <a href="https://www.google.com/maps/dir/?api=1&amp;origin=48.3600,134.2900&amp;destination=47.6500,132.5100&amp;waypoints=47.7500,132.8500&amp;travelmode=driving" target="_blank" rel="noopener">Google 全天多点导航</a>
+          <a class="alt" href="https://uri.amap.com/navigation?from=134.2900,48.3600,%E6%8A%9A%E8%BF%9C&amp;to=132.5100,47.6500,%E5%90%8C%E6%B1%9F&amp;via=132.8500,47.7500,%E8%A1%97%E6%B4%A5%E5%8F%A3&amp;mode=car&amp;callnative=1" target="_blank" rel="noopener">高德</a>
         </div>
       </div>
       <ol class="tl">
         <li>
-          <div class="t"><b>07:00</b><span>UTC+8</span></div>
-          <div class="c"><h4>到哈尔滨东</h4><p>天刚亮。打车到中央大街，先把行李放下、吃口热的。</p></div>
+          <div class="t"><b>08:00</b><span>UTC+8</span></div>
+          <div class="c"><h4>鱼市 · 早市</h4><p>抚远的鱼市早上最热闹，买点鱼干带上路。</p>
+            <div class="meta"><em class="tag">补给</em></div>
+          </div>
         </li>
         <li>
+          <div class="t"><b>09:30</b><span>UTC+8</span></div>
+          <div class="c"><h4>大巴：抚远 → 同江</h4><p>约 3 小时，沿黑龙江往上游走。冬天路滑，班次少，提前问好发车时间。</p>
+            <div class="meta"><em class="tag book">班次少</em></div>
+          </div>
+        </li>
+        <li>
+          <div class="t"><b>12:30</b><span>UTC+8</span></div>
+          <div class="c"><h4>到同江，午饭</h4><p>同江是松花江和黑龙江交汇的地方，江鱼比抚远便宜。</p>
+            <div class="meta"><em class="tag book">住宿 ×1</em></div>
+          </div>
+        </li>
+        <li>
+          <div class="t"><b>14:00</b><span>UTC+8</span></div>
+          <div class="c"><h4><a class="place" href="https://www.google.com/maps/dir/?api=1&amp;destination=47.6500,132.5100" target="_blank" rel="noopener">三江口</a></h4><p>松花江在这里汇入黑龙江，两江颜色不同，冬天冻成两块拼在一起的冰面。</p>
+            <div class="meta"><em class="tag free">免费</em></div>
+          </div>
+        </li>
+        <li>
+          <div class="t"><b>15:30</b><span>UTC+8</span></div>
+          <div class="c"><h4><a class="place" href="https://www.google.com/maps/dir/?api=1&amp;destination=47.7500,132.8500" target="_blank" rel="noopener">街津口赫哲族</a></h4><p>赫哲族聚居的江边村子，鱼皮画、鱼皮衣、杀生鱼。冬天村子安静，能看到冰下网鱼。</p>
+            <div class="meta"><em class="tag">门票</em><span class="navs"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=47.7500,132.8500" target="_blank" rel="noopener">G</a><a href="https://uri.amap.com/navigation?to=132.8500,47.7500,%E8%A1%97%E6%B4%A5%E5%8F%A3&amp;mode=car&amp;callnative=1" target="_blank" rel="noopener">高德</a></span></div>
+          </div>
+        </li>
+        <li>
+          <div class="t"><b>18:00</b><span>UTC+8</span></div>
+          <div class="c"><h4>回同江，晚饭</h4><p>江鱼锅、赫哲族杀生鱼，配一杯白酒。</p>
+            <div class="meta"><em class="tag">晚饭</em></div>
+          </div>
+        </li>
+      </ol>
+      <div class="stay"><b>今晚住</b>同江县城。明天要赶一天的路回哈尔滨。</div>
+    </div>
+  </details>
+
+  <details class="day" id="d14" style="--dc:var(--c5)">
+    <summary>
+      <span class="dnum">D14</span>
+      <span class="dmain"><b>同江 → 佳木斯 → 哈尔滨</b><span>大巴 + 高铁 · 约 5 小时</span></span>
+      <span class="dmeta"><em>-20℃</em>宿 哈尔滨</span>
+    </summary>
+    <div class="daybody">
+      <div class="route">
+        <div class="mini" data-day="14"></div>
+        <div class="routebar"><span>同江</span><span>佳木斯</span><span>依兰</span><span>哈尔滨</span></div>
+        <div class="routelinks">
+          <a href="https://www.google.com/maps/dir/?api=1&amp;origin=47.6500,132.5100&amp;destination=45.7500,126.6300&amp;waypoints=46.8000,130.3200&amp;travelmode=transit" target="_blank" rel="noopener">Google 全天多点导航</a>
+          <a class="alt" href="https://uri.amap.com/navigation?from=132.5100,47.6500,%E5%90%8C%E6%B1%9F&amp;to=126.6300,45.7500,%E5%93%88%E5%B0%94%E6%BB%A8&amp;via=130.3200,46.8000,%E4%BD%B3%E6%9C%A8%E6%96%AF&amp;mode=car&amp;callnative=1" target="_blank" rel="noopener">高德</a>
+        </div>
+      </div>
+      <ol class="tl">
+        <li>
           <div class="t"><b>08:00</b><span>UTC+8</span></div>
-          <div class="c"><h4>中央大街早饭</h4><p>豆腐脑、油条、油炸糕。然后沿面包石走到江边。</p>
+          <div class="c"><h4>同江早市</h4><p>江边小城的早市，冻鱼、冻梨、粘豆包，吃完再走。</p></div>
+        </li>
+        <li>
+          <div class="t"><b>09:00</b><span>UTC+8</span></div>
+          <div class="c"><h4>大巴：同江 → 佳木斯</h4><p>约 2.5 小时。这一段是三江平原的腹地，窗外全是雪地和防风林。</p>
+            <div class="meta"><em class="tag book">班次少</em></div>
+          </div>
+        </li>
+        <li>
+          <div class="t"><b>11:30</b><span>UTC+8</span></div>
+          <div class="c"><h4>佳木斯午饭</h4><p>佳木斯是松花江下游的港口城市，吃一顿铁锅炖再上车。</p>
+            <div class="meta"><em class="tag">午饭</em></div>
+          </div>
+        </li>
+        <li>
+          <div class="t"><b>13:00</b><span>UTC+8</span></div>
+          <div class="c"><h4>高铁：佳木斯 → 哈尔滨</h4><p>约 2 小时。从三江平原回到松嫩平原，窗外重新出现大的城市。</p>
+            <div class="meta"><em class="tag book">需订票</em></div>
+          </div>
+        </li>
+        <li>
+          <div class="t"><b>15:00</b><span>UTC+8</span></div>
+          <div class="c"><h4>到哈尔滨，中央大街</h4><p>放下行李，沿面包石走到江边。最后一个完整的城市日。</p>
+            <div class="meta"><em class="tag book">住宿 ×2</em><span class="navs"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=45.7730,126.6170" target="_blank" rel="noopener">G</a><a href="https://uri.amap.com/navigation?to=126.6170,45.7730,%E4%B8%AD%E5%A4%AE%E5%A4%A7%E8%A1%97&amp;mode=car&amp;callnative=1" target="_blank" rel="noopener">高德</a></span></div>
+          </div>
+        </li>
+        <li>
+          <div class="t"><b>18:00</b><span>UTC+8</span></div>
+          <div class="c"><h4>晚饭：锅包肉</h4><p>老厨家排队久，可以先去吃；四个人三个菜。</p>
+            <div class="meta"><em class="tag">晚饭</em></div>
+          </div>
+        </li>
+      </ol>
+      <div class="stay"><b>今晚住</b>中央大街一带，连住两晚。</div>
+    </div>
+  </details>
+
+  <details class="day" id="d15" style="--dc:var(--c6)">
+    <summary>
+      <span class="dnum">D15</span>
+      <span class="dmain"><b>哈尔滨 · 冰与雪</b><span>中央大街 · 老道外 · 冰雪大世界</span></span>
+      <span class="dmeta"><em>-20℃</em>宿 哈尔滨</span>
+    </summary>
+    <div class="daybody">
+      <div class="route">
+        <div class="mini" data-day="15"></div>
+        <div class="routebar"><span>红专街早市</span><span>松花江</span><span>老道外</span><span>冰雪大世界</span></div>
+        <div class="routelinks">
+          <a href="https://www.google.com/maps/dir/?api=1&amp;origin=45.7730,126.6170&amp;destination=45.8030,126.5850&amp;waypoints=45.7690,126.6260%7C45.7860,126.6200%7C45.7620,126.6500&amp;travelmode=transit" target="_blank" rel="noopener">Google 全天多点导航</a>
+          <a class="alt" href="https://uri.amap.com/navigation?from=126.6170,45.7730,%E4%B8%AD%E5%A4%AE%E5%A4%A7%E8%A1%97&amp;to=126.5850,45.8030,%E5%86%B0%E9%9B%AA%E5%A4%A7%E4%B8%96%E7%95%8C&amp;via=126.6260,45.7690,%E7%BA%A2%E4%B8%93%E8%A1%97%7C126.6200,45.7860,%E6%9D%BE%E8%8A%B1%E6%B1%9F%7C126.6500,45.7620,%E8%80%81%E9%81%93%E5%A4%96&amp;mode=car&amp;callnative=1" target="_blank" rel="noopener">高德</a>
+        </div>
+      </div>
+      <ol class="tl">
+        <li>
+          <div class="t"><b>08:00</b><span>UTC+8</span></div>
+          <div class="c"><h4>红专街早市</h4><p>豆腐脑、油条、油炸糕。然后沿面包石走到江边。</p>
             <div class="meta"><em class="tag free">免费</em></div>
           </div>
         </li>
@@ -1166,11 +1361,7 @@ footer .big{font-family:var(--serif);font-size:15px;color:var(--ink-2);letter-sp
         </li>
         <li>
           <div class="t"><b>13:00</b><span>UTC+8</span></div>
-          <div class="c"><h4>午饭：锅包肉</h4><p>老厨家排队久，可以先去吃；四个人三个菜。</p></div>
-        </li>
-        <li>
-          <div class="t"><b>15:00</b><span>UTC+8</span></div>
-          <div class="c"><h4>回民宿休息</h4><p>晚上要在 -25℃ 里站三小时，下午必须睡一觉。</p></div>
+          <div class="c"><h4>午饭，回民宿休息</h4><p>晚上要在 -25℃ 里站三小时，下午必须睡一觉。</p></div>
         </li>
         <li>
           <div class="t"><b>18:30</b><span>UTC+8</span></div>
@@ -1178,20 +1369,24 @@ footer .big{font-family:var(--serif);font-size:15px;color:var(--ink-2);letter-sp
             <div class="meta"><em class="tag book">需提前购票</em><em class="tag cold">-25℃</em><span class="navs"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=45.8030,126.5850" target="_blank" rel="noopener">G</a><a href="https://uri.amap.com/navigation?to=126.5850,45.8030,%E5%86%B0%E9%9B%AA%E5%A4%A7%E4%B8%96%E7%95%8C&amp;mode=car&amp;callnative=1" target="_blank" rel="noopener">高德</a></span></div>
           </div>
         </li>
+        <li>
+          <div class="t"><b>21:30</b><span>UTC+8</span></div>
+          <div class="c"><h4>回中央大街</h4><p>打车约 25 元。今晚是全程体感最冷的一晚之一，回去喝点热的。</p></div>
+        </li>
       </ol>
-      <div class="stay"><b>今晚住</b>中央大街一带，最后一晚。</div>
+      <div class="stay"><b>今晚住</b>中央大街，最后一晚。</div>
     </div>
   </details>
 
-  <details class="day" id="d14" style="--dc:var(--c6)">
+  <details class="day" id="d16" style="--dc:var(--c6)">
     <summary>
-      <span class="dnum">D14</span>
+      <span class="dnum">D16</span>
       <span class="dmain"><b>哈尔滨 → 南京</b><span>回家</span></span>
       <span class="dmeta"><em>-18℃</em>返程</span>
     </summary>
     <div class="daybody">
       <div class="route">
-        <div class="mini" data-day="14"></div>
+        <div class="mini" data-day="16"></div>
         <div class="routebar"><span>中央大街</span><span>秋林</span><span>太平机场</span><span>南京</span></div>
         <div class="routelinks">
           <a href="https://www.google.com/maps/dir/?api=1&amp;origin=45.7730,126.6170&amp;destination=45.6230,126.2500&amp;waypoints=45.7550,126.6390&amp;travelmode=transit" target="_blank" rel="noopener">Google 全天多点导航</a>
@@ -1201,16 +1396,12 @@ footer .big{font-family:var(--serif);font-size:15px;color:var(--ink-2);letter-sp
       <ol class="tl">
         <li>
           <div class="t"><b>08:30</b><span>UTC+8</span></div>
-          <div class="c"><h4>红专街早市</h4><p>最后一顿油炸糕、豆腐脑、粘豆包。</p></div>
-        </li>
-        <li>
-          <div class="t"><b>09:30</b><span>UTC+8</span></div>
-          <div class="c"><h4>秋林买手信</h4><p>红肠、大列巴、格瓦斯。红肠认"秋林里道斯"，大列巴一个 2 斤。</p>
+          <div class="c"><h4>秋林买手信</h4><p>红肠、大列巴、格瓦斯。红肠认“秋林里道斯”，大列巴一个 2 斤。</p>
             <div class="meta"><em class="tag">购物</em></div>
           </div>
         </li>
         <li>
-          <div class="t"><b>11:00</b><span>UTC+8</span></div>
+          <div class="t"><b>10:30</b><span>UTC+8</span></div>
           <div class="c"><h4>退房，去机场</h4><p>机场大巴约 50 分钟，雪天留 2 小时。</p></div>
         </li>
         <li>
@@ -1230,14 +1421,14 @@ footer .big{font-family:var(--serif);font-size:15px;color:var(--ink-2);letter-sp
 </section>
 
 <section id="todo">
-  <div class="sec-head"><span class="no">03</span><h2>待办清单</h2></div>
+  <div class="sec-head"><span class="no">04</span><h2>待办清单</h2></div>
   <p class="sec-sub">日期没定，按"开售/出发前"排序。做完一项告诉我，我直接在页面上划掉。</p>
   <ol class="todo" id="todoList">
     <li><div class="what"><b>Z176 南京 → 沈阳北 硬卧 ×4</b><span>16 小时，晚上发车。硬卧 337 元，四人一个包厢。</span></div><div class="when">开售即抢<i>最急</i></div></li>
     <li><div class="what"><b>K7065 佳木斯 → 抚远 硬卧 ×4</b><span>23:40 发车，次日 06:35 到。冬季票紧，先候补。</span></div><div class="when">开售即抢<i>最急</i></div></li>
-    <li><div class="what"><b>K7066 抚远 → 哈尔滨东 硬卧 ×4</b><span>16:35 发车，次日清晨到。这趟车过佳木斯是半夜，别下错站。</span></div><div class="when">开售即抢<i>最急</i></div></li>
+    <li><div class="what"><b>抚远 → 同江、同江 → 佳木斯 大巴</b><span>两段各约 3 小时 / 2.5 小时，班次少，提前问发车时间；也可四人包车。</span></div><div class="when">尽早</div></li>
     <li><div class="what"><b>丹东 2 晚 + 延吉 3 晚</b><span>丹东住断桥附近；延吉住大学城或西市场，走路能吃饭。</span></div><div class="when">尽早</div></li>
-    <li><div class="what"><b>二道白河 2 晚 + 雪乡 1 晚 + 抚远 1 晚 + 哈尔滨 1 晚</b><span>雪乡火炕房抢手，问清独立卫浴。</span></div><div class="when">尽早</div></li>
+    <li><div class="what"><b>二道白河 2 + 雪乡 1 + 镜泊湖 1 + 抚远 1 + 同江 1 + 哈尔滨 2 晚</b><span>雪乡火炕房抢手；镜泊湖住湖区或牡丹江。</span></div><div class="when">尽早</div></li>
     <li><div class="what"><b>长白山北景区 实名分时预约 ×4</b><span>提前 1–3 天，前一天 18:00 放票；天池倒站车另买。</span></div><div class="when">出发前</div></li>
     <li><div class="what"><b>防川 门票 + 珲春往返包车</b><span>套票 77 含观光车，15:30 停止入园，上午就要出发。</span></div><div class="when">出发前</div></li>
     <li><div class="what"><b>黑瞎子岛 门票 / 车辆</b><span>联票 110，冬季可自驾登岛；提前问景区路况。</span></div><div class="when">出发前</div></li>
@@ -1247,14 +1438,14 @@ footer .big{font-family:var(--serif);font-size:15px;color:var(--ink-2);letter-sp
     <li><div class="what"><b>丹东断桥 / 虎山长城 / 魔界 / 温泉</b><span>现场买即可，虎山长城要爬 2 小时。</span></div><div class="when">出发前</div></li>
     <li><div class="what"><b>哈尔滨 → 南京 机票 ×4</b><span>下午班，雪天留延误余量。</span></div><div class="when">尽早</div></li>
     <li><div class="what"><b>极寒装备</b><span>雪地靴（-30℃）、羽绒裤、护耳帽、防风面罩、雪套、两副手套、暖宝宝 30 片。</span></div><div class="when">出发前</div></li>
-    <li><div class="what"><b>保险（含滑雪、包车）</b><span>14 天，几十块一份。</span></div><div class="when">出发前</div></li>
+    <li><div class="what"><b>保险（含滑雪、包车）</b><span>16 天，几十块一份。</span></div><div class="when">出发前</div></li>
     <li><div class="what"><b>身份证、学生证、现金 500</b><span>边境地区身份证随身；林区信号差，备现金。</span></div><div class="when">出发前</div></li>
   </ol>
   <p class="todonote">清单是静态的：谁做完了说一声，我改页面，所有人看到的才是同一版。</p>
 </section>
 
 <section id="tips">
-  <div class="sec-head"><span class="no">04</span><h2>实用贴士</h2></div>
+  <div class="sec-head"><span class="no">05</span><h2>实用贴士</h2></div>
   <p class="sec-sub">这条线从 -8℃ 的丹东走到 -28℃ 的抚远，冷是最大的变量。</p>
   <div class="grid2">
     <div class="tip">
@@ -1279,16 +1470,16 @@ footer .big{font-family:var(--serif);font-size:15px;color:var(--ink-2);letter-sp
     <div class="tip">
       <h3>火车 <em>12306</em></h3>
       <ul>
-        <li>预售期 15 天，Z176、K7065、K7066 都是开售即抢。</li>
+        <li>预售期 15 天，Z176、K7065 都是开售即抢。</li>
         <li>四人同包厢：一起下单选"同包厢"，抢不到就候补。</li>
         <li>K7065 佳木斯 23:40 发车，别去错站。</li>
-        <li>K7066 过佳木斯 23:53，别下错站。</li>
+        <li>同江、抚远之间是大巴，班次少，提前一天问发车时间。</li>
       </ul>
     </div>
     <div class="tip">
       <h3>边境 <em>BORDER</em></h3>
       <ul>
-        <li>丹东、图们、防川、抚远都靠近国界，身份证随身。</li>
+        <li>丹东、图们、防川、抚远、同江都靠近国界，身份证随身。</li>
         <li>不要对着哨所、口岸拍照，无人机不要带。</li>
         <li>边防管制临时关闭很常见，行程留半天机动。</li>
         <li>江面封冻也别往江心走，主航道就是国界。</li>
@@ -1297,7 +1488,7 @@ footer .big{font-family:var(--serif);font-size:15px;color:var(--ink-2);letter-sp
     <div class="tip">
       <h3>包车 <em>ROAD</em></h3>
       <ul>
-        <li>长白山—雪乡 480km 是全程唯一长途，用正规营运车。</li>
+        <li>长白山—雪乡 480km 是全程唯一长途，用正规营运车；雪乡—镜泊湖约 2 小时。</li>
         <li>防川往返建议包车，公共交通班次少。</li>
         <li>四人包车按车算，人均便宜；谈好等待费、过路费。</li>
         <li>雪天封路常见，留出半天机动。</li>
@@ -1315,8 +1506,8 @@ footer .big{font-family:var(--serif);font-size:15px;color:var(--ink-2);letter-sp
     <div class="tip">
       <h3>钱 <em>BUDGET</em></h3>
       <ul>
-        <li>人均约 <strong>6,500–7,500 元</strong>：火车 700、高铁 700、机票 800、住宿 1,500、门票 1,200、吃 1,300、包车 700、杂项 400。</li>
-        <li>住宿 10 晚，按人均 150/晚估；雪乡、抚远会超。</li>
+        <li>人均约 <strong>7,500–8,500 元</strong>：火车 500、高铁 800、机票 800、住宿 1,900、门票 1,300、吃 1,400、包车 700、杂项 400。</li>
+        <li>住宿 13 晚，按人均 150/晚估；雪乡、镜泊湖、抚远会超。</li>
         <li>边境小城备 500 现金。</li>
       </ul>
     </div>
@@ -1333,7 +1524,7 @@ footer .big{font-family:var(--serif);font-size:15px;color:var(--ink-2);letter-sp
 </section>
 
 <section id="know">
-  <div class="sec-head"><span class="no">05</span><h2>知识点 · 三条江，三个国家</h2></div>
+  <div class="sec-head"><span class="no">06</span><h2>知识点 · 三条江，三个国家</h2></div>
   <p class="sec-sub">这条线真正的主角是三条界江。把它们的来龙去脉搞清楚，地图就背下来了。</p>
   <div class="know">
     <article>
@@ -1388,28 +1579,28 @@ footer .big{font-family:var(--serif);font-size:15px;color:var(--ink-2);letter-sp
     <article>
       <h3>绿皮车<small>Z / K</small></h3>
       <div>
-        <p>Z176 是 25T 车体的普速直达，白底红条纹，不是严格意义的绿皮；真正的绿皮是 K7065/K7066，烧煤的暖气片、能推开的窗。</p>
-        <p>这三段不是交通，是行程本身：从长江到辽河，从松花江到黑龙江，窗外的雪线一路往北压。</p>
+        <p>Z176 是 25T 车体的普速直达，白底红条纹，不是严格意义的绿皮；真正的绿皮是 K7065（佳木斯—抚远），烧煤的暖气片、能推开的窗。</p>
+        <p>这两段不是交通，是行程本身：从长江到辽河，从松花江到黑龙江，窗外的雪线一路往北压。</p>
       </div>
     </article>
   </div>
 </section>
 
 <section id="plans">
-  <div class="sec-head"><span class="no">06</span><h2>备选与取舍</h2></div>
+  <div class="sec-head"><span class="no">07</span><h2>备选与取舍</h2></div>
   <p class="sec-sub">"同类只留一个"是这条线的编辑原则。下面是四条备选，按你想看什么排。</p>
   <div class="plans">
     <div class="plan on">
-      <header><b>A · 边境线</b><em>本次采用</em><em>14 天</em></header>
-      <p>南京—沈阳—丹东—延吉—防川—长白山—雪乡—佳木斯—抚远—哈尔滨—南京。三条界江、两个民族、一座火山。</p>
-      <p>优点：地域差异最大，从海边到东极。缺点：丹东回沈阳是回头路，抚远来回两夜火车。</p>
-      <p class="cost">人均 ≈ 7,000 元 · 极光 无 · 雾凇 看丹东江雾</p>
+      <header><b>A · 边境线</b><em>本次采用</em><em>16 天</em></header>
+      <p>南京—沈阳—丹东—延吉—防川—长白山—雪乡—镜泊湖—佳木斯—抚远—同江—哈尔滨—南京。三条界江、三个民族、一座火山。</p>
+      <p>优点：地域差异最大，从海边到东极。缺点：丹东回沈阳是回头路，同江回哈尔滨要一整天。</p>
+      <p class="cost">人均 ≈ 7,900 元 · 极光 无 · 雾凇 看丹东江雾</p>
     </div>
     <div class="plan">
-      <header><b>B · 极北线</b><em>12 天</em></header>
-      <p>把抚远换成漠河：哈尔滨—漠河—北极村—哈尔滨，再走雪乡、长白山。看极光，但要两晚火车。</p>
-      <p>优点：极光概率、最北。缺点：和"东极"二选一，且漠河往返吃掉 2 天。</p>
-      <p class="cost">人均 ≈ 6,800 元 · 极光 看 Kp</p>
+      <header><b>B · 极北线</b><em>16 天</em></header>
+      <p>把东极线（抚远、同江）换成漠河：哈尔滨 ⇄ 漠河夜车 + 北极村，其余不变。看极光，但多两晚火车。</p>
+      <p>优点：极光概率、最北。缺点：和"东极"二选一，漠河往返吃掉 2 天。</p>
+      <p class="cost">人均 ≈ 8,000 元 · 极光 看 Kp</p>
     </div>
     <div class="plan">
       <header><b>C · 东三省城市线</b><em>10 天</em></header>
@@ -1419,16 +1610,16 @@ footer .big{font-family:var(--serif);font-size:15px;color:var(--ink-2);letter-sp
     </div>
     <div class="plan">
       <header><b>D · 全程绿皮</b><em>18 天</em></header>
-      <p>南京往返也坐普速，佳木斯—抚远—哈尔滨全绿皮，加同江、街津口赫哲村。</p>
+      <p>南京往返也坐普速，佳木斯—抚远、同江—佳木斯尽量坐普速，加镜泊湖、横道河子。</p>
       <p>优点：最背包客、最省。缺点：需要 18 天，连续三晚火车很耗人。</p>
-      <p class="cost">人均 ≈ 5,500 元</p>
+      <p class="cost">人均 ≈ 6,200 元</p>
     </div>
   </div>
   <div class="risk" style="margin-top:14px">
     <h3>还有五个风险，出发前再看一眼</h3>
     <ol>
       <li><span class="rt"><b>边防管制：</b>防川、黑瞎子岛、图们口岸都可能临时关闭，行程留半天机动，身份证随身。</span></li>
-      <li><span class="rt"><b>K7065/K7066：</b>抚远方向冬季票紧，两趟车都是夜车，硬卧要提前抢。</span></li>
+      <li><span class="rt"><b>K7065：</b>佳木斯→抚远只有这一趟夜车，冬季票紧，硬卧要提前抢。</span></li>
       <li><span class="rt"><b>长白山天池：</b>冬季常因大风关闭，关闭时改看瀑布、绿渊潭、雪岭。</span></li>
       <li><span class="rt"><b>丹东江雾：</b>不是每天有，要 -15℃ 以下、晴、无风，住两晚是提高概率的办法。</span></li>
       <li><span class="rt"><b>极寒：</b>抚远可到 -30℃，相机、手机、无人机都会掉电，别在户外换镜头。</span></li>
@@ -1437,7 +1628,7 @@ footer .big{font-family:var(--serif);font-size:15px;color:var(--ink-2);letter-sp
 </section>
 
 <footer>
-  <div class="big">三条江，三个国家，十四天。</div>
+  <div class="big">三条江，三个国家，一条可以拆开重拼的线。</div>
   <p>所有时间为北京时间（UTC+8）；时钟与倒计时都按绝对时刻计算，在哪个时区打开都不会错。</p>
   <p>车次、票价、景区开放时间以官方当日公告为准；边境地区政策可能临时调整。</p>
 </footer>
@@ -1448,7 +1639,7 @@ footer .big{font-family:var(--serif);font-size:15px;color:var(--ink-2);letter-sp
   var TZ = "Asia/Shanghai";
   /* 填上出发日（如 "2027-01-16T00:00:00+08:00"），整页自动切换为倒计时 */
   var TRIP_START = null;
-  var TOTAL_DAYS = 14;
+  var TOTAL_DAYS = 16;
 
   var EVENTS = [
     { day:1, hm:"17:00", label:"南京站集合", place:"南京站 · 18:32 发车" },
@@ -1462,11 +1653,13 @@ footer .big{font-family:var(--serif);font-size:15px;color:var(--ink-2);letter-sp
     { day:7, hm:"09:45", label:"到长白山", place:"二道白河" },
     { day:8, hm:"06:30", label:"魔界日出", place:"奶头河" },
     { day:9, hm:"16:30", label:"住进雪乡", place:"双峰林场" },
-    { day:10, hm:"23:40", label:"K7065 · 去东极", place:"佳木斯 → 抚远" },
-    { day:11, hm:"10:00", label:"黑瞎子岛", place:"抚远 · 黑龙江" },
-    { day:12, hm:"16:35", label:"K7066 · 回哈尔滨", place:"抚远 → 哈尔滨东" },
-    { day:13, hm:"18:30", label:"冰雪大世界", place:"哈尔滨 · 松北" },
-    { day:14, hm:"14:00", label:"起飞，回家", place:"哈尔滨 → 南京" }
+    { day:10, hm:"11:30", label:"镜泊湖冰瀑", place:"牡丹江 · 镜泊湖" },
+    { day:11, hm:"23:40", label:"K7065 · 去东极", place:"佳木斯 → 抚远" },
+    { day:12, hm:"10:00", label:"黑瞎子岛", place:"抚远 · 黑龙江" },
+    { day:13, hm:"14:00", label:"三江口", place:"同江 · 松花江口" },
+    { day:14, hm:"15:00", label:"回到哈尔滨", place:"中央大街" },
+    { day:15, hm:"18:30", label:"冰雪大世界", place:"哈尔滨 · 松北" },
+    { day:16, hm:"14:00", label:"起飞，回家", place:"哈尔滨 → 南京" }
   ];
 
   function $(s,c){ return (c||document).querySelector(s); }
@@ -1602,11 +1795,13 @@ footer .big{font-family:var(--serif);font-size:15px;color:var(--ink-2);letter-sp
     7:"310 240 150 100",
     8:"310 270 120 80",
     9:"300 200 180 120",
-    10:"340 40 230 170",
-    11:"470 25 130 90",
-    12:"270 30 300 200",
-    13:"250 110 160 107",
-    14:"0 150 600 600"
+    10:"335 190 120 80",
+    11:"330 100 160 160",
+    12:"400 40 160 110",
+    13:"455 40 105 75",
+    14:"285 65 215 125",
+    15:"250 110 160 107",
+    16:"0 150 600 600"
   };
   function buildMini(host, day){
     var src = $("#mapSvg");
