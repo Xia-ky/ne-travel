@@ -205,6 +205,7 @@ html[data-theme="night"] .dnum{color:#0b1116}
 .route{margin-bottom:16px}
 .mini{border:1px solid var(--line);border-radius:12px;background:var(--map-sea);overflow:hidden;display:flex;justify-content:center;align-items:center}
 .mini svg{height:220px;width:auto;max-width:100%;display:block;border-radius:11px}
+@media (min-width:700px){.mini svg{height:300px}}
 .mini-svg .is-dim{opacity:.1}
 .routebar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:9px 0 8px;font-size:10.5px;color:var(--ink-2)}
 .routebar span{padding:2px 7px;border:1px solid var(--line);border-radius:999px;background:var(--card)}
@@ -1605,7 +1606,7 @@ footer .big{font-family:var(--serif);font-size:15px;color:var(--ink-2);letter-sp
     11:"470 25 130 90",
     12:"270 30 300 200",
     13:"250 110 160 107",
-    14:"0 150 600 580"
+    14:"0 150 600 600"
   };
   function buildMini(host, day){
     var src = $("#mapSvg");
